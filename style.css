@@ -1,0 +1,330 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 250%;
+} */
+
+
+
+
+
+ /* body {
+    font-family: verdana;
+    font-size: 2em;
+}
+#mySubmit {
+    font-size: 1em;
+}  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 71%);
+
+}
+
+h1{
+    color: hsla(240, 100%, 50%, 0.608);
+}
+
+form {
+    background-color: hsl(0, 0%, 100%);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.605);
+    box-shadow: 5px 5px 15px hsl(136, 97%, 12%); 
+}
+
+#textbox {
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsla(0, 0%, 0%, 0.649);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 15px;
+    font-size: 1.5em;
+    background-color: black;
+    color: hsl(120, 98%, 48%);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+   background-color: hsl(120, 98%, 49%); 
+   color: black;
+}
+
+#result {
+    font-size: 1.75em;
+    font-weight: bold;
+} */
+
+
+
+
+
+
+
+
+
+
+/* 
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 20%);
+}
+
+
+#calculator {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    border-radius: 30px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsla(0, 1%, 21%, 0.389);
+    color: white;
+}
+
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 15px;
+    max-width: 500px;
+}
+
+
+button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsla(60, 100%, 50%, 0.755);
+}
+button:active{
+    background-color: hsla(60, 100%, 600%, 0.755);
+}
+.operator-btn {
+    background-color: hsl(39, 100%, 55%);
+}
+.operator-btn:hover {
+    background-color: hsl(39, 100%, 65%);
+}
+.operator-btn:active {
+    background-color: hsl(39, 100%, 75%);
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+    margin: 0;
+}
+
+
+#myBox{
+   background-color: lightgreen; 
+   width: 200px;
+   height: 200px;
+   font-weight: bold;
+   font-size: 7.5rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   box-shadow: 5px 5px 15px;
+   cursor: pointer;
+} */
+
+/* #btn {
+    font-size: 3rem;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* #myButton {
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 15px ;
+}
+
+.enabled {
+    background-color: green;
+    color: white;
+}
+
+.disabled {
+    background-color: aqua;
+    color: rgba(0, 0, 0, 0.715);
+}
+
+.hover {
+    box-shadow: 5px 5px 15px black;
+    font-weight: bold;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: hsl(0, 0%, 20%); 
+   
+}
+
+.choices{
+    margin-bottom: 30px;
+}
+
+.choices button {
+    font-size: 7rem;
+    min-width: 160px;
+    margin: 0px 10px;
+    border-radius: 250px;
+    box-shadow: 5px 5px 15px;
+    cursor: pointer;
+    background-color: hsla(182, 25%, 50%, 0.814);
+    transition: background-color 0.5s ease;
+}
+
+.choices button:active{
+    transform: scale(0.9);
+}
+
+.choices button:hover {
+    background-color: hsla(182, 25%, 70%, 0.814);
+}
+
+#playerDisplay, #computerDisplay {
+    font-size: 2.5rem;
+}
+
+#resultDisplay {
+    font-size: 5rem;
+    color: rgba(52, 246, 4, 0.666);
+    margin: 30px 0;
+}
